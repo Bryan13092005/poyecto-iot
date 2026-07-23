@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/logo_recorte.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comedero IoT</title>
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🍽️ Comedero IoT</h1>
+
+      <div class="card">
+        <h2>🍖 Nivel de Comida</h2>
+        <div class="status" id="comida">--%</div>
+        <div class="led" id="ledComida">●</div>
+      </div>
+
+      <div class="card">
+        <h2>💧 Nivel de Agua</h2>
+        <div class="status" id="agua">--%</div>
+        <div class="led" id="ledAgua">●</div>
+      </div>
+
+      <div class="card">
+        <h2>Control</h2>
+        <p>Entregadas: <strong id="entregadas">0</strong></p>
+        <p>Disponibles: <strong id="disponibles">8</strong></p>
+        <button id="btnDarComida">🦴 Dar Comida Manual</button>
+      </div>
+
+      <button id="btnReset">🔄 Resetear Estados</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
